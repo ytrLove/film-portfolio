@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>影视作品集 | Film Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="brand-text">FILM</span>
+            <span class="brand-accent">PORTFOLIO</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">首页</a></li>
+            <li><a href="#works">作品</a></li>
+            <li><a href="#about">关于</a></li>
+            <li><a href="#contact">联系</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="菜单">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">用镜头</span>
+                <span class="title-line accent">讲述故事</span>
+            </h1>
+            <p class="hero-subtitle">Telling Stories Through the Lens</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">24</span>
+                    <span class="stat-label">作品</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">8</span>
+                    <span class="stat-label">获奖</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">年经验</span>
+                </div>
+            </div>
+            <a href="#works" class="cta-button">
+                <span>探索作品</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                </svg>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>向下滚动</span>
+        </div>
+    </section>
+
+    <!-- 作品展示区 -->
+    <section id="works" class="works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">精选作品</span>
+                <h2 class="section-title">我的影视作品</h2>
+            </div>
+            
+            <div class="works-filter">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="short-film">短片</button>
+                <button class="filter-btn" data-filter="documentary">纪录片</button>
+                <button class="filter-btn" data-filter="mv">音乐视频</button>
+                <button class="filter-btn" data-filter="commercial">广告</button>
+            </div>
+
+            <div class="works-grid">
+                <!-- 作品卡片1 -->
+                <article class="work-card" data-category="short-film">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=800&h=600&fit=crop" alt="城市之光">
+                        <div class="card-overlay">
+                            <div class="play-button">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <circle cx="24" cy="24" r="23" stroke="white" stroke-width="2"/>
+                                    <path d="M19 15L35 24L19 33V15Z" fill="white"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">短片</span>
+                        <h3 class="card-title">城市之光</h3>
+                        <p class="card-description">探索现代都市中的孤独与连接</p>
+                        <div class="card-meta">
+                            <span>2024</span>
+                            <span>12分钟</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 作品卡片2 -->
+                <article class="work-card" data-category="documentary">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&h=600&fit=crop" alt="手艺人生">
+                        <div class="card-overlay">
+                            <div class="play-button">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <circle cx="24" cy="24" r="23" stroke="white" stroke-width="2"/>
+                                    <path d="M19 15L35 24L19 33V15Z" fill="white"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">纪录片</span>
+                        <h3 class="card-title">手艺人生</h3>
+                        <p class="card-description">记录传统手工艺人的匠心故事</p>
+                        <div class="card-meta">
+                            <span>2024</span>
+                            <span>25分钟</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 作品卡片3 -->
+                <article class="work-card" data-category="mv">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&h=600&fit=crop" alt="音乐之旅">
+                        <div class="card-overlay">
+                            <div class="play-button">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <circle cx="24" cy="24" r="23" stroke="white" stroke-width="2"/>
+                                    <path d="M19 15L35 24L19 33V15Z" fill="white"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">音乐视频</span>
+                        <h3 class="card-title">音乐之旅</h3>
+                        <p class="card-description">为独立乐队创作的音乐短片</p>
+                        <div class="card-meta">
+                            <span>2023</span>
+                            <span>4分钟</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 作品卡片4 -->
+                <article class="work-card" data-category="commercial">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=600&fit=crop" alt="品牌故事">
+                        <div class="card-overlay">
+                            <div class="play-button">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <circle cx="24" cy="24" r="23" stroke="white" stroke-width="2"/>
+                                    <path d="M19 15L35 24L19 33V15Z" fill="white"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">广告</span>
+                        <h3 class="card-title">品牌故事</h3>
+                        <p class="card-description">为时尚品牌打造的创意广告</p>
+                        <div class="card-meta">
+                            <span>2023</span>
+                            <span>30秒</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 作品卡片5 -->
+                <article class="work-card" data-category="short-film">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&h=600&fit=crop" alt="时光信箱">
+                        <div class="card-overlay">
+                            <div class="play-button">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <circle cx="24" cy="24" r="23" stroke="white" stroke-width="2"/>
+                                    <path d="M19 15L35 24L19 33V15Z" fill="white"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">短片</span>
+                        <h3 class="card-title">时光信箱</h3>
+                        <p class="card-description">关于时间与记忆的奇幻故事</p>
+                        <div class="card-meta">
+                            <span>2023</span>
+                            <span>18分钟</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 作品卡片6 -->
+                <article class="work-card" data-category="documentary">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?w=800&h=600&fit=crop" alt="自然之声">
+                        <div class="card-overlay">
+                            <div class="play-button">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <circle cx="24" cy="24" r="23" stroke="white" stroke-width="2"/>
+                                    <path d="M19 15L35 24L19 33V15Z" fill="white"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">纪录片</span>
+                        <h3 class="card-title">自然之声</h3>
+                        <p class="card-description">探索大自然的声音与韵律</p>
+                        <div class="card-meta">
+                            <span>2022</span>
+                            <span>30分钟</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=800&fit=crop" alt="个人照片">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="years">5+</span>
+                        <span class="text">年经验</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-tag">关于我</span>
+                    <h2 class="section-title">热爱影像的创作者</h2>
+                    <p class="about-description">
+                        我是一名独立影视创作者，专注于用影像讲述有温度的故事。从纪录片到短片，从音乐视频到商业广告，每一个项目都是一次新的创作旅程。
+                    </p>
+                    <p class="about-description">
+                        相信影像的力量能够触动人心，连接不同文化背景的观众。致力于通过独特的视角和创新的叙事方式，创作出既有艺术价值又能引起共鸣的作品。
+                    </p>
+                    <div class="skills">
+                        <div class="skill">
+                            <span class="skill-name">导演</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <span class="skill-name">摄影</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <span class="skill-name">剪辑</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="cta-button secondary">
+                        <span>联系我</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-tag">联系我</span>
+                    <h2 class="section-title">开始合作</h2>
+                    <p class="contact-description">
+                        有项目想法或合作意向？欢迎随时联系我，让我们一起创作精彩的作品。
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <span>contact@filmmaker.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <span>+86 138 0000 0000</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>北京市朝阳区</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder=" " required>
+                        <label for="name">您的姓名</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder=" " required>
+                        <label for="email">电子邮箱</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" placeholder=" " required></textarea>
+                        <label for="message">项目详情</label>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        <span>发送消息</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"/>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="brand-text">FILM</span>
+                    <span class="brand-accent">PORTFOLIO</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="微博">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M10.098 20.323c-3.977.391-7.414-1.406-7.672-4.02-.259-2.609 2.759-5.047 6.74-5.441 3.979-.394 7.413 1.404 7.671 4.018.259 2.6-2.759 5.049-6.739 5.443zM20.196 9.4a5.007 5.007 0 0 0-4.691-3.269 5.007 5.007 0 0 0-3.27 1.389c-.215.215-.377.465-.489.735a5.007 5.007 0 0 0 1.152 5.258c.391.391.853.681 1.364.877a5.007 5.007 0 0 0 5.258-1.152 5.007 5.007 0 0 0 .877-1.364 5.007 5.007 0 0 0 .76-2.138 5.007 5.007 0 0 0-0.961-0.336z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="抖音">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1 0-5.78 2.92 2.92 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 15.63a6.33 6.33 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="B站">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774l-1.174-1.12a1.234 1.234 0 0 1-.373-.906c0-.356.124-.658.373-.907l.027-.027c.267-.249.573-.373.92-.373.347 0 .653.124.92.373L9.653 4.44c.071.071.134.142.187.213h4.267a.836.836 0 0 1 .16-.213l2.853-2.747c.267-.249.573-.373.92-.373.347 0 .662.151.929.4.267.249.391.551.391.907 0 .355-.124.657-.373.906zM5.333 7.24c-.746.018-1.373.276-1.88.773-.506.498-.769 1.13-.786 1.894v7.52c.017.764.28 1.395.786 1.893.507.498 1.134.756 1.88.773h13.334c.746-.017 1.373-.275 1.88-.773.506-.498.769-1.129.786-1.893v-7.52c-.017-.765-.28-1.396-.786-1.894-.507-.497-1.134-.755-1.88-.773zM8 11.107c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373zm8 0c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Film Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 视频模态框 -->
+    <div class="video-modal" id="videoModal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="关闭">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                        <polygon points="5 3 19 12 5 21 5 3"/>
+                    </svg>
+                    <p>视频播放器</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
